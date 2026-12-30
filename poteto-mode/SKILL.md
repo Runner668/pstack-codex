@@ -11,7 +11,7 @@ Keep user instructions, permissions and required confirmations in force. Do not 
 
 ## Route work
 
-Read `references/pstack/skills/<name>/GUIDE.md` for the relevant pstack skill. These are copies of upstream `SKILL.md` files, renamed to prevent automatic discovery. Resolve bundled skill names through this directory even when the guide uses Cursor slash commands. Read only the guides needed for the task.
+Read `references/pstack/skills/<name>/GUIDE.md` for the relevant pstack skill. These are copies of upstream `SKILL.md` files, renamed to prevent automatic discovery. Resolve the path relative to this skill's directory, even when the guide uses Cursor slash commands. When the user asks to use or invoke a named pstack skill, read and follow its bundled guide before checking Codex's standalone skill list or saying that the skill is unavailable. For example, `show-me-your-work` maps to `references/pstack/skills/show-me-your-work/GUIDE.md`. If the guide is missing, check available Codex skills before reporting that no matching skill is available. Read only the guides needed for the task.
 
 - For a feature, read `architect` when boundaries need design and the relevant `principle-foundational-thinking` and `principle-laziness-protocol` guides. Use the feature playbook in `references/pstack/skills/poteto-mode/playbooks/feature.md` as guidance.
 - For a bug, read `principle-fix-root-causes` and use the bug-fix playbook. Read `tdd` when a focused regression test is practical.
