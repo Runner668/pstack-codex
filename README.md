@@ -35,6 +35,8 @@ Before replacing the existing skill, the installer moves it to `poteto-mode-back
 
 `$poteto-mode` enables a workflow for the current conversation. Later engineering tasks use relevant pstack guides. The workflow ends when you exit the mode or start a new conversation. It is not a global Codex setting. If the conversation loses context, invoke the skill again.
 
+While `$poteto-mode` is active, it routes tasks to bundled pstack guides as needed. You can also ask it to use a guide by name, such as `show-me-your-work`. Bundled guides are available through `$poteto-mode` and do not appear as separate Codex skills.
+
 The guides come from pstack, but Cursor-specific commands, models, automations, and agent configuration are not installed as Codex features. Codex still controls the available tools and permissions. The installer does not run bundled scripts.
 
 ## Files and license
